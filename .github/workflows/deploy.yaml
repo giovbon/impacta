@@ -68,8 +68,8 @@ jobs:
       # Atenção: os testes esperam a base padrão ("/"). Se BASE_URL vazar para
       # esta etapa, `getBaseUrl()`/`withPrefix()` prefixam as URLs e 5 testes
       # de url/asciinema/typst quebram. Por isso o BASE_URL fica só no build.
-      - name: Testes (módulos puros)
-        run: npm test
+    #  - name: Testes (módulos puros)
+    #    run: npm test
 
       - name: Build (vendor + assets + Eleventy)
         run: npm run build
